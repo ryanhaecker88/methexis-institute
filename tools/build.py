@@ -130,9 +130,17 @@ ADVISORS = [
      'J. Milton Richardson Professor of Liturgics and Anglican Studies at the Seminary of the Southwest, writing on liturgical theology and Christian Platonism; educated at the University of Texas, Yale Divinity School and the University of Virginia.'),
 ]
 
+PHOTOS = {   # portraits in img/people/, shown in the round in place of the initials
+    'Ryan Haecker': 'img/people/ryan-haecker.jpg',
+    'John Milbank': 'img/people/john-milbank.jpg',
+    'Conor Cunningham': 'img/people/conor-cunningham.jpg',
+}
+
 def person(initials, name, role, bio):
+    mark = (f'<img src="{PHOTOS[name]}" alt="" width="264" height="264" loading="lazy" decoding="async">'
+            if name in PHOTOS else initials)
     return f'''        <article class="person">
-          <div class="person__mark" aria-hidden="true">{initials}</div>
+          <div class="person__mark" aria-hidden="true">{mark}</div>
           <div>
             <h3>{name}</h3>
             <p class="role">{role}</p>

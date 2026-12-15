@@ -99,7 +99,6 @@ def shell(*, path, title, description, body, current=None, home=False):
       </div>
       <div class="small">
         <span>&copy; <span class="year">{YEAR}</span> Methexis Institute. A 501(c)(3) non-profit charity.</span>
-        <span>Set in Cormorant Garamond and EB Garamond, both under the SIL Open Font Licence.</span>
       </div>
     </div>
   </footer>

@@ -132,6 +132,7 @@ ADVISORS = [
 
 PHOTOS = {   # portraits in img/people/, shown in the round in place of the initials
     'Ryan Haecker': 'img/people/ryan-haecker.jpg',
+    'Matthew Boulter': 'img/people/matthew-boulter.jpg',
     'John Milbank': 'img/people/john-milbank.jpg',
     'Conor Cunningham': 'img/people/conor-cunningham.jpg',
 }

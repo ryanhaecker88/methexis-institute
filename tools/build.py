@@ -250,7 +250,7 @@ HOME = f'''    <section class="hero" aria-labelledby="hero-h">
           <article class="event">
             <p class="when">Every Sunday · 1 pm Central</p>
             <h3>Forbidden Books</h3>
-            <p>A student-led reading group for the advanced study of theology and philosophy, meeting weekly in Austin and online. Recent readings have ranged from Bachelard and Erik Peterson to Habermas and Negarestani.</p>
+            <p>A student-led reading group for the advanced study of theology and philosophy, meeting weekly in Austin and online. Recent readings have ranged from Evagrius of Pontus and Solovyov to Foucault and von Balthasar.</p>
             <p class="meta">Hybrid: in person and online. Write for the location and the link.</p>
             <a class="more" href="outreach.html#forbidden-books">The reading list</a>
           </article>
@@ -609,11 +609,11 @@ THEATRE = f'''    <section class="page-head">
 {SUPPORT_BAND}'''
 
 READINGS = [
-    ('12 April 2026', 'Gaston Bachelard', 'The New Scientific Spirit'),
-    ('19 April 2026', 'Reza Negarestani', 'Intelligence and Spirit'),
-    ('26 April 2026', 'Cyril O\u2019Regan', 'Gnostic Return in Modernity'),
-    ('3 May 2026', 'Erik Peterson', 'Monotheism as a Political Problem'),
-    ('10 May 2026', 'Jürgen Habermas', 'The Structural Transformation of the Public Sphere'),
+    ('22 November', 'Evagrius of Pontus', 'The Gnostic Trilogy'),
+    ('29 November', 'Laura C. McCormack', 'Magic and Melancholia'),
+    ('6 December', 'Vladimir Solovyov', 'The Meaning of Love'),
+    ('13 December', 'Michel Foucault', 'The History of Sexuality'),
+    ('20 December', 'Hans Urs von Balthasar', 'Love Alone Is Credible'),
 ]
 
 EDUCATION = f'''    <section class="page-head">
@@ -631,11 +631,11 @@ EDUCATION = f'''    <section class="page-head">
           <h2 id="fb-h" style="margin:0.8rem 0 1.4rem">Forbidden Books</h2>
           <p>A student-led reading group for the advanced study of theology and philosophy. The group meets every Sunday from 1 pm to 3 pm Central time, in person in Austin and online, and takes one book, or a substantial part of one, each week. Newcomers are welcome at any point in the sequence.</p>
           <p>For the location and the link to join, write to <a href="mailto:{EMAIL}?subject=Forbidden%20Books">{EMAIL}</a>.</p>
-          <h3 style="margin-top:2.4rem">Spring 2026 readings</h3>
+          <h3 style="margin-top:2.4rem">Autumn 2026 readings</h3>
           <ul class="schedule" style="margin-top:1rem">
 {chr(10).join(f'            <li><span class="date">{d}</span><span class="work">{w}<span>{a}</span></span><span class="time">1 pm to 3 pm</span></li>' for d, a, w in READINGS)}
           </ul>
-          <p class="muted" style="margin-top:1rem;font-size:1rem">The autumn sequence will be posted here as it is settled.</p>
+          <p class="muted" style="margin-top:1rem;font-size:1rem">The next sequence will be posted here as it is settled.</p>
         </div>
         <aside class="aside">
           <div class="headword">Sundays<small>1 pm to 3 pm Central</small></div>

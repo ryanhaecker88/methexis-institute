@@ -349,7 +349,7 @@ ABOUT = f'''    <section class="page-head">
 {people_group('Board of Advisors', ADVISORS)}
         <div class="people-group">
           <h3>Fellows</h3>
-          <p>The Institute appoints research fellows whose projects it helps to fund and to publicise. The directors serve as its first fellows; further appointments will be announced here. Scholars interested in a fellowship are invited to <a href="mailto:{EMAIL}?subject=Fellowship%20enquiry">write to the Institute</a>.</p>
+          <p>Scholars interested in a fellowship are invited to <a href="mailto:{EMAIL}?subject=Fellowship%20enquiry">write to the Institute</a>.</p>
         </div>
       </div>
     </section>

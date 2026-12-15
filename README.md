@@ -33,9 +33,10 @@ methexis-institute/
 │   ├── js/hierarchy.js    The armillary
 │   ├── js/site.js         Menu, pause control, keyboard steering, reduced motion
 │   ├── fonts/             Cormorant Garamond and EB Garamond, with licences
-│   └── img/               Fallback still, Open Graph image, icons
+│   └── img/               The logo, icons, fallback still, Open Graph image
 └── tools/
     ├── build.py           Generates the pages from one shared shell (see below)
+    ├── logo/              The painted emblem and the script that makes the logo files
     └── …                  Screenshot and image generation helpers (not published)
 ```
 
@@ -145,10 +146,32 @@ state), and caps its drawing buffer at 2× pixel density. Browsers without
 canvas support, and readers with JavaScript off, see `img/rig-still.png`
 instead.
 
+## The logo
+
+The logo is the Institute's own painted emblem, `tools/logo/source.png`, with
+the white plaque painted out in the blue of the plate, using the emblem's own
+paper texture, and the name set across the middle in one line of letterspaced
+capitals in Cormorant Garamond, the site's display face, in navy. The grey
+around the emblem is made transparent.
+
+- `img/logo-mark.png` (with `@2x` and `@3x`): beside the name in the header;
+- `img/favicon-32.png` and `img/favicon-192.png`: the browser tab;
+- `img/apple-touch-icon.png`: the home screen icon on phones;
+- `img/methexis-institute-logo.png`: a large transparent copy, for print and
+  social media.
+
+To change the colours or the lettering, edit the settings at the top of
+`tools/logo/make_logo.py` and run it; it writes every size at once. It needs
+Python 3 with `Pillow`, `numpy`, `opencv-python`, `fonttools` and `brotli`.
+
+```
+python3 tools/logo/make_logo.py
+```
+
 ## Regenerating the images
 
-The still, the Open Graph image and the icons are screenshots of the real
-armillary and the real favicon, taken with Playwright's headless Chromium.
+The still and the Open Graph image are screenshots of the real armillary,
+taken with Playwright's headless Chromium.
 With Python 3, `playwright` and `Pillow` installed:
 
 ```
@@ -156,8 +179,6 @@ cd tools
 python3 shoot.py "file://$PWD/still.html" ../docs/img/rig-still.png --w 700 --h 700 --el '#c' --alpha
 python3 shoot.py "file://$PWD/still.html" ../docs/img/rig-still@2x.png --w 700 --h 700 --el '#c' --alpha --scale 2
 python3 shoot.py "file://$PWD/og.html" ../docs/img/og.png --w 1200 --h 630
-python3 shoot.py "file://$PWD/icons.html?size=32"  ../docs/img/favicon-32.png --w 64 --h 64 --el '#i' --alpha
-python3 shoot.py "file://$PWD/icons.html?size=180" ../docs/img/apple-touch-icon.png --w 200 --h 200 --el '#i'
 ```
 
 ## Sources and licences
@@ -166,5 +187,6 @@ The Institute's purpose, research units, people, events and fees follow its
 current site; the research outputs and seminars are taken from the President's
 curriculum vitae (September 2026); the text here is newly written. Cormorant
 Garamond and EB Garamond are included under the SIL Open Font Licence 1.1,
-with the licence texts beside the font files. The armillary, the favicon and
-all other assets were made for this site.
+with the licence texts beside the font files. The logo is made from the
+Institute's own emblem; the armillary and all other assets were made for this
+site.

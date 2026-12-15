@@ -20,6 +20,8 @@ MARK = '''<svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusa
   <circle cx="20" cy="20" r="2.3" fill="currentColor"/>
 </svg>'''
 
+LOGO = '<img class="brand__logo" src="img/logo-mark.png" srcset="img/logo-mark@2x.png 2x, img/logo-mark@3x.png 3x" width="43" height="48" alt="">'
+
 NAV = [('about.html', 'About'), ('research.html', 'Research'), ('outreach.html', 'Outreach'), ('network.html', 'Trinitarian Ontology Network'), ('theatre.html', 'Theatre Troupe')]
 
 def shell(*, path, title, description, body, current=None, home=False):
@@ -42,12 +44,12 @@ def shell(*, path, title, description, body, current=None, home=False):
   <meta property="og:image" content="{SITE}img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@MethexisATX">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/favicon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2">
   {'<script src="js/hierarchy.js" defer></script>' if home else ''}
   <script src="js/site.js" defer></script>
 </head>
@@ -56,7 +58,7 @@ def shell(*, path, title, description, body, current=None, home=False):
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="index.html" aria-label="Methexis Institute, home">
-        {MARK}
+        {LOGO}
         <span class="brand__name">Methexis Institute<small>Theology &amp; Philosophy</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>

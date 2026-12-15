@@ -124,6 +124,7 @@ li { margin: 0.25em 0; }
 .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: 0.7rem; text-decoration: none; color: var(--ink); }
 .brand__mark { width: 2rem; height: 2rem; color: var(--gold); flex: none; }
+.brand__logo { display: block; height: 3rem; width: auto; flex: none; }
 .brand__name { font-family: var(--font-display); font-weight: 600; font-size: 1.45rem; letter-spacing: 0.01em; line-height: 1; white-space: nowrap; }
 .brand__name small { display: block; font-family: var(--font-text); font-variant-caps: small-caps; font-weight: 500; font-size: 0.72rem; letter-spacing: 0.16em; color: var(--muted); margin-top: 0.3rem; }
 .nav { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2rem); }
@@ -350,6 +351,7 @@ li { margin: 0.25em 0; }
   .pubs { grid-template-columns: 1fr; gap: 0.1rem 0; }
   .pubs dd { margin-bottom: 0.8rem; }
   .seminars { grid-template-columns: 1fr; }
+  .brand__logo { height: 2.6rem; }
   .brand__name { font-size: 1.25rem; }
   .brand__name small { display: none; }
   .rig__foot { flex-direction: column; align-items: center; text-align: center; }

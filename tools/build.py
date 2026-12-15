@@ -135,6 +135,8 @@ PHOTOS = {   # portraits in img/people/, shown in the round in place of the init
     'John Milbank': 'img/people/john-milbank.jpg',
     'Conor Cunningham': 'img/people/conor-cunningham.jpg',
     'Daniel Bonevac': 'img/people/daniel-bonevac.jpg',
+    'Anthony Baker': 'img/people/anthony-baker.jpg',
+    'Nathan Jennings': 'img/people/nathan-jennings.jpg',
 }
 
 def person(initials, name, role, bio):

@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8">
+<style>
+  @font-face{font-family:"Cormorant Garamond";font-weight:500;src:url("../docs/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"EB Garamond";font-weight:400;src:url("../docs/fonts/eb-garamond-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"EB Garamond";font-weight:400;font-style:italic;src:url("../docs/fonts/eb-garamond-greek-400-italic.woff2") format("woff2");unicode-range:U+0370-03FF}
+  @font-face{font-family:"EB Garamond";font-weight:500;src:url("../docs/fonts/eb-garamond-latin-500-normal.woff2") format("woff2")}
+  html,body{margin:0}
+  .og{position:relative;width:1200px;height:630px;overflow:hidden;color:#ffffff;font-family:"EB Garamond",serif;
+    background:radial-gradient(120% 90% at 72% 38%,#4f8ec3 0%,#4682b4 28%,#2f5f8c 62%,#24507a 100%)}
+  .text{position:absolute;left:84px;top:150px;width:560px}
+  .label{font-variant-caps:small-caps;letter-spacing:.12em;font-weight:500;font-size:22px;color:#f2c14e;display:flex;align-items:center;gap:14px}
+  .label::before{content:"";width:40px;height:1px;background:#f2c14e}
+  h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:96px;line-height:1;margin:18px 0 12px}
+  .greek{font-size:30px;font-style:italic;margin:0 0 22px;color:rgba(255,255,255,.9)}
+  .greek span{font-style:normal;font-variant-caps:small-caps;letter-spacing:.1em;font-size:24px;margin-left:12px;color:#f2c14e}
+  .strap{font-size:26px;line-height:1.35;margin:0;max-width:26ch}
+  canvas{position:absolute;right:60px;top:35px;width:560px;height:560px}
+</style>
+<div class="og">
+  <canvas id="c"></canvas>
+  <div class="text">
+    <div class="label">Austin, Texas</div>
+    <h1>Methexis Institute</h1>
+    <p class="greek">μέθεξις <span>participation</span></p>
+    <p class="strap">Advanced study of theology and philosophy, undertaken together rather than apart.</p>
+  </div>
+</div>
+<script src="../docs/js/hierarchy.js"></script>
+<script>window.rig=Hierarchy.mount(document.getElementById('c'),{autoRotate:false,idle:false,startYaw:0.4,startPitch:0.3});</script>

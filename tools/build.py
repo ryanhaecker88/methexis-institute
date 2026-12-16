@@ -439,8 +439,8 @@ SA_PUBS = {
 }
 
 TO_INTRO = ''
-JCCRU_INTRO = 'The unit\u2019s published and forthcoming work, by Ryan Haecker, under the running title <em>Jesuit Cybernetics</em>, together with the hyperdigital studies from which it grew.'
-SA_INTRO = 'The unit\u2019s work to date, by Ryan Haecker, ahead of the monograph in preparation.'
+JCCRU_INTRO = ''
+SA_INTRO = ''
 
 def pubs_block(intro, groups):
     parts = ['        <div class="outputs">\n          <h3>Outputs</h3>' + ('\n          <p>' + intro + '</p>' if intro else '')]

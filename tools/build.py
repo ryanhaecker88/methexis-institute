@@ -438,12 +438,12 @@ SA_PUBS = {
     ],
 }
 
-TO_INTRO = 'Work from the unit\u2019s programme by the Institute\u2019s President, Ryan Haecker.'
+TO_INTRO = ''
 JCCRU_INTRO = 'The unit\u2019s published and forthcoming work, by Ryan Haecker, under the running title <em>Jesuit Cybernetics</em>, together with the hyperdigital studies from which it grew.'
 SA_INTRO = 'The unit\u2019s work to date, by Ryan Haecker, ahead of the monograph in preparation.'
 
 def pubs_block(intro, groups):
-    parts = ['        <div class="outputs">\n          <h3>Outputs</h3>\n          <p>' + intro + '</p>']
+    parts = ['        <div class="outputs">\n          <h3>Outputs</h3>' + ('\n          <p>' + intro + '</p>' if intro else '')]
     for heading, entries in groups.items():
         parts.append('          <h4>' + heading + '</h4>\n          <dl class="pubs">')
         for year, html in entries:

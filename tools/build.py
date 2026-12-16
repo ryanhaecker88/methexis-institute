@@ -470,7 +470,7 @@ RESEARCH = f'''    <section class="page-head">
       <div class="wrap">
         <p class="label">Research</p>
         <h1>Three units, one question</h1>
-        <p class="lede">Each unit approaches from a different side the question the Institute exists to ask: how the created order participates in its ground, and what that participation asks of thought. Beneath each unit stand its outputs to date: books, chapters, articles and papers.</p>
+        <p class="lede">Each unit approaches from a different side the question the Institute exists to ask: how the created order participates in its ground, and what that participation asks of thought.</p>
       </div>
     </section>
 
